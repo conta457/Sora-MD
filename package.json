@@ -1,0 +1,22 @@
+{
+  "name": "sora-md",
+  "version": "19.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Conhecimento, estudos e utilidades",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/aurora-bootstrap.js",
+    "check": "node --check src/aurora-audio.js && node --check src/aurora-banners.js && node --check src/aurora-bootstrap.js && node --check src/aurora-brand.js && node --check src/aurora-build.js && node --check src/aurora-commands.js && node --check src/aurora-connection.js && node --check src/aurora-core.js && node --check src/aurora-database.js && node --check src/aurora-dispatch.js && node --check src/aurora-doctor.js && node --check src/aurora-extended.js && node --check src/aurora-extras.js && node --check src/aurora-features.js && node --check src/aurora-identity.js && node --check src/aurora-linkfilter.js && node --check src/aurora-login.js && node --check src/aurora-media.js && node --check src/aurora-native.js && node --check src/aurora-technology.js && node --check src/aurora-utilities.js && node --check src/aurora-group-events.js && node --check src/aurora-administration.js && node --check src/aurora-independent.js && node --check src/aurora-expansion.js && node --check src/aurora-permissions.js && node --check src/aurora-terminal.js && node --check src/aurora-profiles.js",
+    "doctor": "node src/aurora-doctor.js",
+    "build": "node src/aurora-build.js"
+  },
+  "dependencies": {
+    "baileys": "7.0.1",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "0.12.0",
+    "mysql2": "^3.14.0"
+  }
+}
